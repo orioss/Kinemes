@@ -1,0 +1,4 @@
+{
+  "name": "Kinemes",
+  "install": "bash .cursor/install.sh"
+}
